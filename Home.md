@@ -3,15 +3,15 @@ Welcome to the AdaptoUILibrary wiki!
 ## Installation
 Install the library into your app startup
 ```c#
-builder.Services.AddSimpleDockLayoutLibrary();
+builder.Services.AddAdaptoUILibrary();
 ```
 Add following stylesheet
 ```html
-<link rel="stylesheet" href="_content/SimpleDockUILayoutLibrary/scss/theme.light.css"/>
+<link rel="stylesheet" href="_content/AdaptoUILibrary/scss/theme.light.css"/>
 ```
 Add following script at the end of the body
 ```html
-<script src="_content/SimpleDockUILayoutLibrary/ts/sdui-lib.js"></script>
+<script src="_content/AdaptoUILibrary/ts/sdui-lib.js"></script>
 ```
 ## Example usage
 Creating blank ```DockPanel``` and opening ```DockContent``` windows
